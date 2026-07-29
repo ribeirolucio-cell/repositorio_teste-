@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroConecta | O Seu Blog de Agronegócio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <h1>Agro<span>Conecta</span></h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Tecnologia</a></li>
+        <li><a href="#">Sustentabilidade</a></li>
+        <li><a href="#">Mercado</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle">🌙 Modo Escuro</button>
+  </header>
+
+  <section class="hero">
+    <h2>Inovação e Sustentabilidade no Campo</h2>
+    <p>As principais notícias, tecnologias e tendências do agronegócio moderno.</p>
+  </section>
+
+  <div class="container">
+    <main class="posts">
+      
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=600&q=80" alt="Drones na agricultura">
+        <div class="card-content">
+          <span class="tag">Tecnologia</span>
+          <h3>Uso de Drones na Agricultura de Precisão</h3>
+          <p>Descubra como os drones estão otimizando o monitoramento de safras e reduzindo custos na pulverização.</p>
+          <button class="btn-like">❤️ <span class="like-count">12</span> Curtidas</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="Campo de trigo">
+        <div class="card-content">
+          <span class="tag">Sustentabilidade</span>
+          <h3>Manejo Integrado de Pragas no Cultivo de Grãos</h3>
+          <p>Práticas sustentáveis que ajudam a proteger a lavoura mantendo o equilíbrio do ecossistema.</p>
+          <button class="btn-like">❤️ <span class="like-count">8</span> Curtidas</button>
+        </div>
+      </article>
+
+    </main>
+
+    <aside class="sidebar">
+      <h3>Sobre o Blog</h3>
+      <p>O AgroConecta traz conteúdos práticos para produtores rurais, agrônomos e entusiastas do setor agrícola.</p>
+      
+      <div class="newsletter">
+        <h3>Receba Notícias</h3>
+        <input type="email" id="email-input" placeholder="Seu e-mail aqui...">
+        <button onclick="assinarNewsletter()">Inscrever-se</button>
+        <p id="msg-newsletter"></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 AgroConecta - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
